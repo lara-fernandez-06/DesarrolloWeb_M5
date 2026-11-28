@@ -15,3 +15,5 @@ Ejemplos:
 ## Autopsia
 La IA me sugirió hacer el cambio de modo oscuro a modo claro con una regla @layer base que cambiaba algunas variables del index.css cuando el html tenía la clase dark. 
 Preferí hacer esto y reescribir las variables que se utilizan en la página web antes que ir escribiendo en todos los componentes que quiero que cambien la condición extra dark: y su alternativa, ya que eso podía llevar a tener demasiadas propiedades.
+
+Cuando estaba haciendo el bonus, para hacerlo un poco más interesante, le pedí a Claude que me hiciese otra animación para que fueran apareciendo los elementos según bajas con el ratón, y cuando lo generó incluyó un @media(prefers-reduced-motion: no-preference). Le pregunté al respecto y me dijo que esta regla desactivaría la animación para aquellos que pidan menos movimiento en sus webs, ya que a algunas personas les causan mareos o incomodidad. Me pareció muy interesante, así que decidí dejarlo.

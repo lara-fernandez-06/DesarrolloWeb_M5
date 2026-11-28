@@ -6,11 +6,9 @@
   --color-primario: #21382d;
   --color-primario-claro: #5c7f63;
   --color-primario-suave: #a8c3a0;
-  --color-texto: #e6e8e4;
   --color-blanco: #e6e8e4; /*Son iguales, porque hay algunos textos que siempre queremos en blanco*/
   --color-secundario-claro: #a3c4d4;
   --color-primario-noche: #16261e;
-  --color-fondo: #1a1a19;
 
   --color-fondo: #e6e8e4;
   --color-texto: #21382d;
@@ -20,6 +18,14 @@
   --shadow-b: 0 4px 0;
   --shadow-b-hover: 0 2px 0;
   --drop-shadow-b: 0 4px 0;
+
+  --animate-aparecer: aparecer 0.8s ease-out both;
+
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(2rem); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
 }
 
 @layer base {
@@ -37,4 +43,13 @@
   background-image: url('./assets/img/wave-middle.svg');
   background-size: 100% 100%;
   background-repeat: no-repeat;
+}
+
+/*Van apareciendo los elementos según vas bajando en la página*/
+@utility aparecer-scroll {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: var(--animate-aparecer);
+      animation-timeline: view();
+      animation-range: entry;
+    }
 }

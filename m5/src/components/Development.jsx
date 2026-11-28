@@ -9,10 +9,10 @@ const fases = [
 
 export default function Development() {
   return (
-    <section id="desarrollo" className=" min-h-screen px-30 py-40 md:px-8 bg-wave text-blanco">
-      <h2 className="mb-10 text-3xl font-bold uppercase">Development update</h2>
+    <section id="desarrollo" className=" min-h-screen px-15 py-40 md:px-8 bg-wave text-blanco">
+      <h2 className="mb-10 text-3xl font-bold uppercase aparecer-scroll">Development update</h2>
 
-      <ol className="flex flex-col md:flex-row ">
+      <ol className="flex flex-col md:flex-row aparecer-scroll">
         {fases.map((fase) => (
           <li key={fase.titulo} className="group flex gap-4 md:flex-1 md:flex-col">
             <div aria-hidden="true" className="flex flex-col items-center md:flex-row">

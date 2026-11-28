@@ -12,7 +12,7 @@ export default function Info(){
 
     return(
         
-        <section id="info" className="px-5 py-16 md:px-8">
+        <section id="info" className="px-5 py-16 md:px-8 animate-aparecer">
             <div className="mb-12 flex flex-col items-center gap-4 text-center">
                 <h1 className="drop-shadow-b drop-shadow-primario">
                     {/*lo que hacemos es el degradado y lo clipeamos a las letras*/}
