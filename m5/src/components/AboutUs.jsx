@@ -15,12 +15,10 @@ export default function AboutUs() {
       <ul className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap text-texto">
         {equipo.map((miembro) =>{
             return(
-                <li className="border-l-4 border-primario-claro pl-4 sm:flex-1 sm:basis-52">
+                <li key={miembro.nombre} className="border-l-4 border-primario-claro pl-4 sm:flex-1 sm:basis-52">
                     <strong className="block">{miembro.nombre}</strong>{miembro.puesto}
                 </li>
-            )
-            
-            
+            )           
         })}
       </ul>
     </section>
