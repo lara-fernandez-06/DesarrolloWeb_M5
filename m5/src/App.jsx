@@ -1,8 +1,8 @@
 
-import './App.css'
 import AboutUs from './components/AboutUs'
 import Header from './components/Header'
 import Info from './components/Info'
+import Footer from './components/Footer'
 
 function App() {
 
@@ -11,6 +11,7 @@ function App() {
       <Header/>
       <Info/>
       <AboutUs/>
+      <Footer/>
     </div>
   )
 }
