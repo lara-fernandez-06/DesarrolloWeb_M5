@@ -31,3 +31,10 @@
      
   }
 }
+
+/*Esto coloca bien la imagen de fondo del development. algunas son normas que no están definidas en tailwind*/
+@utility bg-wave {
+  background-image: url('./assets/img/wave-middle.svg');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}

@@ -1,3 +1,5 @@
+import waveMiddle from '../assets/img/wave-middle.svg'
+
 const fases = [
   { titulo: 'Prototipo', estado: 'En marcha', actual:true },
   { titulo: 'Demo', estado: 'Siguiente paso' },
@@ -7,7 +9,7 @@ const fases = [
 
 export default function Development() {
   return (
-    <section id="desarrollo" className="mx-auto min-h-screen max-w-5xl px-5 py-16 md:px-8 text-texto">
+    <section id="desarrollo" className=" min-h-screen px-30 py-40 md:px-8 bg-wave text-blanco">
       <h2 className="mb-10 text-3xl font-bold uppercase">Development update</h2>
 
       <ol className="flex flex-col md:flex-row ">
