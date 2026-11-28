@@ -3,6 +3,7 @@ import AboutUs from './components/AboutUs'
 import Header from './components/Header'
 import Info from './components/Info'
 import Footer from './components/Footer'
+import Development from './components/Development'
 
 function App() {
 
@@ -10,6 +11,7 @@ function App() {
     <div className='bg-fondo'>
       <Header/>
       <Info/>
+      <Development/>
       <AboutUs/>
       <Footer/>
     </div>
