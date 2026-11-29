@@ -9,7 +9,7 @@ const equipo = [
 
 export default function AboutUs() {
   return (
-    <section id="equipo" className="mx-auto min-h-screen max-w-5xl px-15 py-16 md:px-8">
+    <section id="equipo" className="mx-auto md:min-h-screen max-w-5xl px-15 py-16 md:px-8">
       <h2 className="text-3xl text-texto font-bold uppercase">About us</h2>
 
       <ul className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap text-texto">

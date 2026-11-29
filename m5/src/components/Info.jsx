@@ -25,7 +25,7 @@ export default function Info(){
             <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">
                 {tarjetas.map((tarjeta) => (
                 <article key={tarjeta.titulo} className="overflow-hidden rounded-md border-b-4 border-primario-claro bg-primario">
-                    <img className="aspect-video w-full object-cover" src={tarjeta.imagen} alt="" />
+                    <img className="aspect-video w-full object-cover" src={tarjeta.imagen} alt={tarjeta.titulo} />
                     <h3 className="p-4 text-center text-xl font-bold uppercase text-blanco">{tarjeta.titulo}</h3>
                 </article>
                 ))}
