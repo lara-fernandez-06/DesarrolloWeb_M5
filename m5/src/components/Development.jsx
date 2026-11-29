@@ -9,7 +9,7 @@ const fases = [
 
 export default function Development() {
   return (
-    <section id="desarrollo" className=" min-h-screen px-15 py-40 md:px-8 bg-wave text-blanco">
+    <section id="desarrollo" className=" min-h-screen px-15 pb-20 pt-30 md:py-40 md:px-8 bg-wave text-blanco justify-center">
       <h2 className="mb-10 text-3xl font-bold uppercase aparecer-scroll">Development update</h2>
 
       <ol className="flex flex-col md:flex-row aparecer-scroll">
